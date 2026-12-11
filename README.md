@@ -73,7 +73,7 @@ Os prints abaixo demonstram as configurações realizadas e a simulação do flu
 
 ### 1. Campo personalizado — Nível de atendimento
 
-![Campo Nível de atendimento](img/nivel-atendimento.png)
+![Campo Nível de atendimento](prints/campo.png)
 
 ### 2. Workflow com status Escalado N2
 
