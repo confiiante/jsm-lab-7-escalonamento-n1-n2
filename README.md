@@ -1,6 +1,6 @@
 # JSM: Escalonamento N1 para N2 — Fluxo de Atendimento e Documentação Técnica
 
-Laboratório 10 da minha trilha prática de estudos em **Atlassian: Jira + Confluence**.
+Laboratório 7 da minha trilha prática de estudos em **Atlassian: Jira + Confluence**.
 
 ## Objetivo
 
